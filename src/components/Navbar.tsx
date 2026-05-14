@@ -50,6 +50,7 @@ const Navbar = () => {
         {/* Mobile toggle */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
+          aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
           className="md:hidden text-foreground"
         >
           {mobileOpen ? <X size={24} /> : <Menu size={24} />}

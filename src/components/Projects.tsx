@@ -79,12 +79,14 @@ const Projects = () => {
               <div className="flex gap-3">
                 <a
                   href={project.github}
+                  aria-label={`${project.title} GitHub repository`}
                   className="p-2 rounded-lg bg-secondary hover:bg-primary/20 transition-colors"
                 >
                   <Github size={16} />
                 </a>
                 <a
                   href={project.live}
+                  aria-label={`${project.title} live demo`}
                   className="p-2 rounded-lg bg-secondary hover:bg-primary/20 transition-colors"
                 >
                   <ExternalLink size={16} />
