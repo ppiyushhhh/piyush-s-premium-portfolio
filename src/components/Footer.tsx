@@ -7,10 +7,10 @@ const Footer = () => (
         Built with <Heart size={14} className="text-accent" /> by Piyush Prasad
       </p>
       <div className="flex items-center gap-4">
-        <a href="https://github.com/piyushprasad" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
+        <a href="https://github.com/piyushprasad" target="_blank" rel="noopener noreferrer" aria-label="Piyush Prasad's GitHub profile" className="text-muted-foreground hover:text-foreground transition-colors">
           <Github size={18} />
         </a>
-        <a href="https://linkedin.com/in/piyushprasad" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
+        <a href="https://linkedin.com/in/piyushprasad" target="_blank" rel="noopener noreferrer" aria-label="Piyush Prasad's LinkedIn profile" className="text-muted-foreground hover:text-foreground transition-colors">
           <Linkedin size={18} />
         </a>
       </div>

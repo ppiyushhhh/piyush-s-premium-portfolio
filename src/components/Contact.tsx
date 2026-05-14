@@ -38,8 +38,10 @@ const Contact = () => {
           className="glass rounded-2xl p-8 space-y-5"
         >
           <div className="relative">
+            <label htmlFor="contact-name" className="sr-only">Your Name</label>
             <User size={16} className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground" />
             <input
+              id="contact-name"
               type="text"
               placeholder="Your Name"
               required
@@ -47,8 +49,10 @@ const Contact = () => {
             />
           </div>
           <div className="relative">
+            <label htmlFor="contact-email" className="sr-only">Your Email</label>
             <Mail size={16} className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground" />
             <input
+              id="contact-email"
               type="email"
               placeholder="Your Email"
               required
@@ -56,8 +60,10 @@ const Contact = () => {
             />
           </div>
           <div className="relative">
+            <label htmlFor="contact-message" className="sr-only">Your Message</label>
             <MessageSquare size={16} className="absolute left-4 top-4 text-muted-foreground" />
             <textarea
+              id="contact-message"
               rows={4}
               placeholder="Your Message"
               required

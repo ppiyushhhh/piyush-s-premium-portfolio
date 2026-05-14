@@ -30,7 +30,8 @@ const Hero = () => {
             className="font-display font-bold text-5xl sm:text-6xl lg:text-7xl leading-tight mb-6"
           >
             Piyush{" "}
-            <span className="gradient-text">Prasad</span>
+            <span className="gradient-text">Prasad</span>{" "}
+            <span className="text-muted-foreground">— Cloud & DevOps Engineer</span>
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -52,6 +53,7 @@ const Hero = () => {
               href="https://github.com/piyushprasad"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Piyush Prasad's GitHub profile"
               className="p-3 rounded-xl glass hover-glow hover:border-primary/50 transition-all"
             >
               <Github size={20} />
@@ -60,6 +62,7 @@ const Hero = () => {
               href="https://linkedin.com/in/piyushprasad"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Piyush Prasad's LinkedIn profile"
               className="p-3 rounded-xl glass hover-glow hover:border-primary/50 transition-all"
             >
               <Linkedin size={20} />
